@@ -18,7 +18,7 @@ FinAI - веб-приложение для анализа личных фина�
 | Импорт | `importFin.html` | Область загрузки выписки (только PDF/CSV) с краткими инструкциями | 
 
 ## Структура проекта 
-
+ 
 ``` 
 stitch_finai_banking_analytics_platform/ 
 ├── assets/
